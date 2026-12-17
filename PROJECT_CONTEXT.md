@@ -1,6 +1,6 @@
 # Kontekst projektu
 
-Ostatnia aktualizacja: 2026-11-25.
+Ostatnia aktualizacja: 2026-12-17.
 
 ## Cel i ustalenia
 
@@ -63,6 +63,11 @@ Praca odbywa się w VS Code z rozszerzeniem Codex na dwóch komputerach, z wykor
 - Kontekst trafia na drugi komputer przez wysłanie i pobranie zmian w GitHub; nie synchronizuje się samą zmianą rozmowy.
 
 ## Ostatnia zmiana i weryfikacja
+
+### 2026-12-17 — plan raportu końcowego
+
+- Przy pracy nad raportem przeczytaj [RAPORT_KONCOWY.md](RAPORT_KONCOWY.md). Szymon odpowiada za A, Borys za B. Na tym etapie powstał tylko plan. Pierwotny harmonogram wymaga potwierdzenia.
+- Po pobraniu zmian lokalny i zdalny main wskazywały 3dc8166. Porównano oba szablony z przykładem, zakres rozdziałów z kodem i historią Git, a wyniki z zapisem z 25.11. Bez zmian aplikacji i ponownego uruchamiania testów.
 
 ### 2026-11-25 — commit końcowych testów
 

@@ -1,5 +1,7 @@
 # Szron — sklep narciarski z wypożyczalnią
 
+**Raport końcowy** — [podział pracy 50/50, wymagania i instrukcja dla obu autorów](RAPORT_KONCOWY.md). Szymon przygotowuje część A, Borys część B.
+
 ## Poradnik „Wybierz swoją trasę”
 
 Na stronie głównej wybierz poziom: początkujący, średniozaawansowany lub zaawansowany.
